@@ -58,6 +58,7 @@
 ## 🌱 Open Source
 Contributing through Nexus Spring of Code 2026 (NSoC '26).
 <!-- OPEN_SOURCE:START -->
+- [Civic-Help-Setu #2357](https://github.com/GoldRay19/Civic-Help-Setu/pull/2357) — Export only the selected service records (#1955) (open, awaiting review)
 - [Open-Source-Contribution-Atelier #3797](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3797) — Stop the global .flex.gap-N rule from centring every flex row (#3787) (open, awaiting review)
 - [Open-Source-Contribution-Atelier #3796](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3796) — Validate lesson slugs as lowercase kebab-case (#3745) (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
