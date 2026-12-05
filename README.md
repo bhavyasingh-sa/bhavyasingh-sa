@@ -10,7 +10,7 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/stats.svg" alt="bhavyasingh-sa's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20261204" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20261205" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/activity.svg" alt="Activity Overview" width="49%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20261204" alt="Bhavya singh's GitHub Trophies" />
+  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20261205" alt="Bhavya singh's GitHub Trophies" />
 </p>
 
 <p align="center">
@@ -59,12 +59,12 @@
 Contributing through Nexus Spring of Code 2026 (NSoC '26).
 <!-- OPEN_SOURCE:START -->
 - [Civic-Help-Setu #2357](https://github.com/GoldRay19/Civic-Help-Setu/pull/2357) — Export only the selected service records (#1955) (open, awaiting review)
-- [Open-Source-Contribution-Atelier #3797](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3797) — Stop the global .flex.gap-N rule from centring every flex row (#3787) (open, awaiting review)
-- [Open-Source-Contribution-Atelier #3796](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3796) — Validate lesson slugs as lowercase kebab-case (#3745) (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
 - [dynamic_ledge #9](https://github.com/shandilyaswagat/dynamic_ledge/pull/9) — Show the brightness indicator only for the brightness keys, and shorten it (open, awaiting review)
 - [dynamic_ledge #8](https://github.com/shandilyaswagat/dynamic_ledge/pull/8) — Add an Edit menu so copy and paste work in the notch's text fields (open, awaiting review)
+- [Open-Source-Contribution-Atelier #3797](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3797) — Stop the global .flex.gap-N rule from centring every flex row (#3787) (merged)
+- [Open-Source-Contribution-Atelier #3796](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3796) — Validate lesson slugs as lowercase kebab-case (#3745) (merged)
 - [PetSathi #381](https://github.com/Riya-Kharade/PetSathi/pull/381) — Replace the emojis on the Dogs topic cards with icons and update the Dog Breeds photo (merged)
 - [kalamio #166](https://github.com/kalamiohq/kalamio/pull/166) — Show the saved bio length and fix the wording in the Edit Profile counter (merged)
 - [kalamio #161](https://github.com/kalamiohq/kalamio/pull/161) — Hide like and comment counts when they're zero (merged)
