@@ -58,6 +58,7 @@
 ## 🌱 Open Source
 Contributing through Nexus Spring of Code 2026 (NSoC '26).
 <!-- OPEN_SOURCE:START -->
+- [kalamio #181](https://github.com/kalamiohq/kalamio/pull/181) — Stop escaping article text on save (open, awaiting review)
 - [Open-Source-Contribution-Atelier #3819](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3819) — Enforce one card per front/back pair in a deck (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
