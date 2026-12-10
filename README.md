@@ -63,6 +63,7 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26).
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
 - [dynamic_ledge #9](https://github.com/shandilyaswagat/dynamic_ledge/pull/9) — Show the brightness indicator only for the brightness keys, and shorten it (open, awaiting review)
 - [dynamic_ledge #8](https://github.com/shandilyaswagat/dynamic_ledge/pull/8) — Add an Edit menu so copy and paste work in the notch's text fields (open, awaiting review)
+- [kalamio #187](https://github.com/kalamiohq/kalamio/pull/187) — Use article, time and real links on the article page (merged)
 - [kalamio #181](https://github.com/kalamiohq/kalamio/pull/181) — Stop escaping article text on save (merged)
 - [SecureFlow #2561](https://github.com/GauravKarakoti/SecureFlow/pull/2561) — Close secret-redaction gaps across report formats (#2453) (merged)
 - [kalamio #179](https://github.com/kalamiohq/kalamio/pull/179) — Use real headings on the home feed and the article page (merged)
