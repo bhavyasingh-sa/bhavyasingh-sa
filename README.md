@@ -58,6 +58,7 @@
 ## 🌱 Open Source
 Contributing through Nexus Spring of Code 2026 (NSoC '26).
 <!-- OPEN_SOURCE:START -->
+- [Open-Source-Contribution-Atelier #3847](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3847) — Add tone presets to the Maintainer Reply Tone Coach (#3700) (open, awaiting review)
 - [Open-Source-Contribution-Atelier #3841](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3841) — Add factory_boy factories and use them in the tests (#3743) (open, awaiting review)
 - [Open-Source-Contribution-Atelier #3819](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3819) — Enforce one card per front/back pair in a deck (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
