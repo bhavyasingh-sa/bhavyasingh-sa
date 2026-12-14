@@ -13,17 +13,20 @@ END = "<!-- OPEN_SOURCE:END -->"
 # Each group is one collapsible section in the README, in this order.
 # A PR goes in the first group it matches. Matching is by PR label (compared
 # without case or punctuation, so "NSoC'26" and "nsoc26" are the same) or by
-# repository, for events that do not label their PRs.
+# repository, for events that do not label their PRs. "prs" is for a single
+# pull request that has no label, written as "owner/repo#number" in lowercase.
 EVENTS = [
     {
         "title": "Nexus Spring of Code 2026 (NSoC '26)",
         "labels": {"nsoc26"},
         "repos": set(),
+        "prs": {"saisiddi/raktsetu#84"},
     },
     {
         "title": "OSDC Winter of Code 2026",
         "labels": {"woc", "woc2026"},
         "repos": {"sohamkukreti/urlias"},
+        "prs": set(),
     },
 ]
 OTHER_TITLE = "Other contributions"
@@ -70,8 +73,9 @@ def normalize(text):
 def event_title(pr):
     labels = {normalize(label["name"]) for label in pr.get("labels", [])}
     repo = pr["repository"]["nameWithOwner"].lower()
+    pr_id = f"{repo}#{pr['number']}"
     for event in EVENTS:
-        if labels & event["labels"] or repo in event["repos"]:
+        if labels & event["labels"] or repo in event["repos"] or pr_id in event["prs"]:
             return event["title"]
     return OTHER_TITLE
 

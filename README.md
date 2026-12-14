@@ -60,7 +60,7 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 22 merged, 3 open</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 23 merged, 3 open</summary>
 
 - [Open-Source-Contribution-Atelier #3847](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3847) — Add tone presets to the Maintainer Reply Tone Coach (#3700) (open, awaiting review)
 - [Open-Source-Contribution-Atelier #3841](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3841) — Add factory_boy factories and use them in the tests (#3743) (open, awaiting review)
@@ -83,6 +83,7 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 - [CodePulse #305](https://github.com/code-with-abhi-i5/CodePulse/pull/305) — Add reusable battle code snippet with line numbers and copy button (merged)
 - [raktsetu #90](https://github.com/saisiddi/raktsetu/pull/90) — Emergency resources page with official links. Closes #50 (merged)
 - [raktsetu #87](https://github.com/saisiddi/raktsetu/pull/87) — Add real screenshots to the README. Closes #45 (merged)
+- [raktsetu #84](https://github.com/saisiddi/raktsetu/pull/84) — Add a skip to main content link. Closes #43 (merged)
 - [CodePulse #146](https://github.com/code-with-abhi-i5/CodePulse/pull/146) — Add a Claim XP celebration modal for completed challenges (merged)
 - [CodePulse #115](https://github.com/code-with-abhi-i5/CodePulse/pull/115) — Add customizable color palettes (merged)
 - [CAREERFORGE #382](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/382) — Hide article reader when hidden attribute is set (merged)
@@ -98,13 +99,12 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>Other contributions</b> — 1 merged, 4 open</summary>
+<summary><b>Other contributions</b> — 4 open</summary>
 
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
 - [dynamic_ledge #9](https://github.com/shandilyaswagat/dynamic_ledge/pull/9) — Show the brightness indicator only for the brightness keys, and shorten it (open, awaiting review)
 - [dynamic_ledge #8](https://github.com/shandilyaswagat/dynamic_ledge/pull/8) — Add an Edit menu so copy and paste work in the notch's text fields (open, awaiting review)
-- [raktsetu #84](https://github.com/saisiddi/raktsetu/pull/84) — Add a skip to main content link. Closes #43 (merged)
 
 </details>
 <!-- OPEN_SOURCE:END -->
