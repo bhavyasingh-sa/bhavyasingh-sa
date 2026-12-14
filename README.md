@@ -56,7 +56,7 @@
 - **[Space-mission-simulator](https://github.com/bhavyasingh-sa/Space-mission-simulator)** — Space mission simulator. `C++`
 
 ## 🌱 Open Source
-Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Code 2026. Open an event below to see its pull requests.
+Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Code 2026. Click the arrow next to an event to see its pull requests.
 
 <!-- OPEN_SOURCE:START -->
 <details>
