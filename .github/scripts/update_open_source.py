@@ -10,6 +10,24 @@ README = "README.md"
 START = "<!-- OPEN_SOURCE:START -->"
 END = "<!-- OPEN_SOURCE:END -->"
 
+# Each group is one collapsible section in the README, in this order.
+# A PR goes in the first group it matches. Matching is by PR label (compared
+# without case or punctuation, so "NSoC'26" and "nsoc26" are the same) or by
+# repository, for events that do not label their PRs.
+EVENTS = [
+    {
+        "title": "Nexus Spring of Code 2026 (NSoC '26)",
+        "labels": {"nsoc26"},
+        "repos": set(),
+    },
+    {
+        "title": "OSDC Winter of Code 2026",
+        "labels": {"woc", "woc2026"},
+        "repos": {"sohamkukreti/urlias"},
+    },
+]
+OTHER_TITLE = "Other contributions"
+
 
 def fetch_prs():
     out = subprocess.run(
@@ -17,7 +35,7 @@ def fetch_prs():
             "gh", "search", "prs",
             "--author", USER,
             "--limit", "100",
-            "--json", "repository,number,title,state,url,createdAt,closedAt",
+            "--json", "repository,number,title,state,url,createdAt,closedAt,labels",
         ],
         check=True, capture_output=True, text=True,
     ).stdout
@@ -45,17 +63,62 @@ def sort_key(pr):
     return when or ""
 
 
+def normalize(text):
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def event_title(pr):
+    labels = {normalize(label["name"]) for label in pr.get("labels", [])}
+    repo = pr["repository"]["nameWithOwner"].lower()
+    for event in EVENTS:
+        if labels & event["labels"] or repo in event["repos"]:
+            return event["title"]
+    return OTHER_TITLE
+
+
+def pr_line(pr):
+    repo = pr["repository"]["name"]
+    return (
+        f"- [{repo} #{pr['number']}]({pr['url']}) — "
+        f"{clean_title(pr['title'])} ({status_label(pr['state'])})"
+    )
+
+
+def counts(prs):
+    merged = sum(1 for p in prs if p["state"] == "merged")
+    still_open = sum(1 for p in prs if p["state"] == "open")
+    parts = []
+    if merged:
+        parts.append(f"{merged} merged")
+    if still_open:
+        parts.append(f"{still_open} open")
+    return ", ".join(parts)
+
+
 def build(prs):
     shown = [p for p in prs if p["state"] in ("merged", "open")]
     shown.sort(key=sort_key, reverse=True)
     shown.sort(key=lambda p: p["state"] != "open")
-    lines = []
+
+    order = [event["title"] for event in EVENTS] + [OTHER_TITLE]
+    groups = {title: [] for title in order}
     for p in shown:
-        repo = p["repository"]["name"]
-        lines.append(
-            f"- [{repo} #{p['number']}]({p['url']}) — {clean_title(p['title'])} ({status_label(p['state'])})"
+        groups[event_title(p)].append(p)
+
+    sections = []
+    for title in order:
+        items = groups[title]
+        if not items:
+            continue
+        # The blank line after </summary> is needed so the list renders as Markdown.
+        sections.append(
+            "<details>\n"
+            f"<summary><b>{title}</b> — {counts(items)}</summary>\n"
+            "\n"
+            + "\n".join(pr_line(p) for p in items)
+            + "\n\n</details>"
         )
-    return "\n".join(lines)
+    return "\n\n".join(sections)
 
 
 def main():

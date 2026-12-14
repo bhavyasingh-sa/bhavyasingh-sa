@@ -10,7 +10,7 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/stats.svg" alt="bhavyasingh-sa's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20261213" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20261214" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/activity.svg" alt="Activity Overview" width="49%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20261213" alt="Bhavya singh's GitHub Trophies" />
+  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20261214" alt="Bhavya singh's GitHub Trophies" />
 </p>
 
 <p align="center">
@@ -56,15 +56,15 @@
 - **[Space-mission-simulator](https://github.com/bhavyasingh-sa/Space-mission-simulator)** — Space mission simulator. `C++`
 
 ## 🌱 Open Source
-Contributing through Nexus Spring of Code 2026 (NSoC '26).
+Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Code 2026. Open an event below to see its pull requests.
+
 <!-- OPEN_SOURCE:START -->
+<details>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 22 merged, 3 open</summary>
+
 - [Open-Source-Contribution-Atelier #3847](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3847) — Add tone presets to the Maintainer Reply Tone Coach (#3700) (open, awaiting review)
 - [Open-Source-Contribution-Atelier #3841](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3841) — Add factory_boy factories and use them in the tests (#3743) (open, awaiting review)
 - [Open-Source-Contribution-Atelier #3819](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3819) — Enforce one card per front/back pair in a deck (open, awaiting review)
-- [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
-- [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
-- [dynamic_ledge #9](https://github.com/shandilyaswagat/dynamic_ledge/pull/9) — Show the brightness indicator only for the brightness keys, and shorten it (open, awaiting review)
-- [dynamic_ledge #8](https://github.com/shandilyaswagat/dynamic_ledge/pull/8) — Add an Edit menu so copy and paste work in the notch's text fields (open, awaiting review)
 - [SecureFlow #2737](https://github.com/GauravKarakoti/SecureFlow/pull/2737) — Align skill docs and manifest with validation rules (#2455) (merged)
 - [kalamio #187](https://github.com/kalamiohq/kalamio/pull/187) — Use article, time and real links on the article page (merged)
 - [kalamio #181](https://github.com/kalamiohq/kalamio/pull/181) — Stop escaping article text on save (merged)
@@ -83,11 +83,30 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26).
 - [CodePulse #305](https://github.com/code-with-abhi-i5/CodePulse/pull/305) — Add reusable battle code snippet with line numbers and copy button (merged)
 - [raktsetu #90](https://github.com/saisiddi/raktsetu/pull/90) — Emergency resources page with official links. Closes #50 (merged)
 - [raktsetu #87](https://github.com/saisiddi/raktsetu/pull/87) — Add real screenshots to the README. Closes #45 (merged)
-- [raktsetu #84](https://github.com/saisiddi/raktsetu/pull/84) — Add a skip to main content link. Closes #43 (merged)
 - [CodePulse #146](https://github.com/code-with-abhi-i5/CodePulse/pull/146) — Add a Claim XP celebration modal for completed challenges (merged)
 - [CodePulse #115](https://github.com/code-with-abhi-i5/CodePulse/pull/115) — Add customizable color palettes (merged)
 - [CAREERFORGE #382](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/382) — Hide article reader when hidden attribute is set (merged)
 - [CAREERFORGE #369](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/369) — Add availability status badge (merged)
+
+</details>
+
+<details>
+<summary><b>OSDC Winter of Code 2026</b> — 1 open</summary>
+
+- [URLias #21](https://github.com/SohamKukreti/URLias/pull/21) — Add screenshots and demo GIF to README (open, awaiting review)
+
+</details>
+
+<details>
+<summary><b>Other contributions</b> — 1 merged, 4 open</summary>
+
+- [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
+- [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
+- [dynamic_ledge #9](https://github.com/shandilyaswagat/dynamic_ledge/pull/9) — Show the brightness indicator only for the brightness keys, and shorten it (open, awaiting review)
+- [dynamic_ledge #8](https://github.com/shandilyaswagat/dynamic_ledge/pull/8) — Add an Edit menu so copy and paste work in the notch's text fields (open, awaiting review)
+- [raktsetu #84](https://github.com/saisiddi/raktsetu/pull/84) — Add a skip to main content link. Closes #43 (merged)
+
+</details>
 <!-- OPEN_SOURCE:END -->
 
 ## 🔗 Connect with Me
