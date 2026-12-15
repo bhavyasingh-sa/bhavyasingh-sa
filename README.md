@@ -10,7 +10,7 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/stats.svg" alt="bhavyasingh-sa's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20261214" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20261215" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/activity.svg" alt="Activity Overview" width="49%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20261214" alt="Bhavya singh's GitHub Trophies" />
+  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20261215" alt="Bhavya singh's GitHub Trophies" />
 </p>
 
 <p align="center">
@@ -60,11 +60,11 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 23 merged, 3 open</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 26 merged</summary>
 
-- [Open-Source-Contribution-Atelier #3847](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3847) — Add tone presets to the Maintainer Reply Tone Coach (#3700) (open, awaiting review)
-- [Open-Source-Contribution-Atelier #3841](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3841) — Add factory_boy factories and use them in the tests (#3743) (open, awaiting review)
-- [Open-Source-Contribution-Atelier #3819](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3819) — Enforce one card per front/back pair in a deck (open, awaiting review)
+- [Open-Source-Contribution-Atelier #3847](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3847) — Add tone presets to the Maintainer Reply Tone Coach (#3700) (merged)
+- [Open-Source-Contribution-Atelier #3841](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3841) — Add factory_boy factories and use them in the tests (#3743) (merged)
+- [Open-Source-Contribution-Atelier #3819](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3819) — Enforce one card per front/back pair in a deck (merged)
 - [SecureFlow #2737](https://github.com/GauravKarakoti/SecureFlow/pull/2737) — Align skill docs and manifest with validation rules (#2455) (merged)
 - [kalamio #187](https://github.com/kalamiohq/kalamio/pull/187) — Use article, time and real links on the article page (merged)
 - [kalamio #181](https://github.com/kalamiohq/kalamio/pull/181) — Stop escaping article text on save (merged)
@@ -92,9 +92,10 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>OSDC Winter of Code 2026</b> — 1 open</summary>
+<summary><b>OSDC Winter of Code 2026</b> — 1 merged, 1 open</summary>
 
-- [URLias #21](https://github.com/SohamKukreti/URLias/pull/21) — Add screenshots and demo GIF to README (open, awaiting review)
+- [URLias #23](https://github.com/SohamKukreti/URLias/pull/23) — Handle host:port and local URLs in normalizeUrl (open, awaiting review)
+- [URLias #21](https://github.com/SohamKukreti/URLias/pull/21) — Add screenshots and demo GIF to README (merged)
 
 </details>
 
