@@ -60,8 +60,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 27 merged</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 27 merged, 1 open</summary>
 
+- [CAREERFORGE #6195](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/6195) — Add floating scroll-to-top button with progress ring (#5265) (open, awaiting review)
 - [CAREERFORGE #6187](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/6187) — Add floating scroll-to-top button with progress ring (#5395) (merged)
 - [Open-Source-Contribution-Atelier #3847](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3847) — Add tone presets to the Maintainer Reply Tone Coach (#3700) (merged)
 - [Open-Source-Contribution-Atelier #3841](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3841) — Add factory_boy factories and use them in the tests (#3743) (merged)
@@ -103,9 +104,8 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>Other contributions</b> — 5 open</summary>
+<summary><b>Other contributions</b> — 4 open</summary>
 
-- [CAREERFORGE #6195](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/6195) — Add floating scroll-to-top button with progress ring (#5265) (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
 - [dynamic_ledge #9](https://github.com/shandilyaswagat/dynamic_ledge/pull/9) — Show the brightness indicator only for the brightness keys, and shorten it (open, awaiting review)
