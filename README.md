@@ -60,9 +60,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 27 merged, 1 open</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 28 merged</summary>
 
-- [CAREERFORGE #6195](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/6195) — Add floating scroll-to-top button with progress ring (#5265) (open, awaiting review)
+- [CAREERFORGE #6195](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/6195) — Add floating scroll-to-top button with progress ring (#5265) (merged)
 - [CAREERFORGE #6187](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/6187) — Add floating scroll-to-top button with progress ring (#5395) (merged)
 - [Open-Source-Contribution-Atelier #3847](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3847) — Add tone presets to the Maintainer Reply Tone Coach (#3700) (merged)
 - [Open-Source-Contribution-Atelier #3841](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3841) — Add factory_boy factories and use them in the tests (#3743) (merged)
@@ -94,10 +94,10 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>OSDC Winter of Code 2026</b> — 2 merged, 2 open</summary>
+<summary><b>OSDC Winter of Code 2026</b> — 3 merged, 1 open</summary>
 
 - [pyjiit #28](https://github.com/codelif/pyjiit/pull/28) — Add pytest and a CI test job with crypto vectors (#19) (open, awaiting review)
-- [URLias #23](https://github.com/SohamKukreti/URLias/pull/23) — Handle host:port and local URLs in normalizeUrl (open, awaiting review)
+- [URLias #23](https://github.com/SohamKukreti/URLias/pull/23) — Handle host:port and local URLs in normalizeUrl (merged)
 - [android-drama-timer #11](https://github.com/ManOfDiamond/android-drama-timer/pull/11) — Add GitHub Actions workflow for lint and build (#9) (merged)
 - [URLias #21](https://github.com/SohamKukreti/URLias/pull/21) — Add screenshots and demo GIF to README (merged)
 
