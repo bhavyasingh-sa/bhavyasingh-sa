@@ -93,21 +93,23 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>OSDC Winter of Code 2026</b> — 1 merged, 1 open</summary>
+<summary><b>OSDC Winter of Code 2026</b> — 2 merged, 2 open</summary>
 
+- [pyjiit #28](https://github.com/codelif/pyjiit/pull/28) — Add pytest and a CI test job with crypto vectors (#19) (open, awaiting review)
 - [URLias #23](https://github.com/SohamKukreti/URLias/pull/23) — Handle host:port and local URLs in normalizeUrl (open, awaiting review)
+- [android-drama-timer #11](https://github.com/ManOfDiamond/android-drama-timer/pull/11) — Add GitHub Actions workflow for lint and build (#9) (merged)
 - [URLias #21](https://github.com/SohamKukreti/URLias/pull/21) — Add screenshots and demo GIF to README (merged)
 
 </details>
 
 <details>
-<summary><b>Other contributions</b> — 1 merged, 4 open</summary>
+<summary><b>Other contributions</b> — 5 open</summary>
 
+- [CAREERFORGE #6195](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/6195) — Add floating scroll-to-top button with progress ring (#5265) (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
 - [dynamic_ledge #9](https://github.com/shandilyaswagat/dynamic_ledge/pull/9) — Show the brightness indicator only for the brightness keys, and shorten it (open, awaiting review)
 - [dynamic_ledge #8](https://github.com/shandilyaswagat/dynamic_ledge/pull/8) — Add an Edit menu so copy and paste work in the notch's text fields (open, awaiting review)
-- [android-drama-timer #11](https://github.com/ManOfDiamond/android-drama-timer/pull/11) — Add GitHub Actions workflow for lint and build (#9) (merged)
 
 </details>
 <!-- OPEN_SOURCE:END -->
