@@ -20,7 +20,7 @@ EVENTS = [
         "title": "Nexus Spring of Code 2026 (NSoC '26)",
         "labels": {"nsoc26"},
         "repos": set(),
-        "prs": {"saisiddi/raktsetu#84"},
+        "prs": {"saisiddi/raktsetu#84", "pratyush-panda-2006/careerforge#6195"},
     },
     {
         "title": "OSDC Winter of Code 2026",
