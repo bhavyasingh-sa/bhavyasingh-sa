@@ -25,7 +25,11 @@ EVENTS = [
     {
         "title": "OSDC Winter of Code 2026",
         "labels": {"woc", "woc2026"},
-        "repos": {"sohamkukreti/urlias"},
+        "repos": {
+            "sohamkukreti/urlias",
+            "manofdiamond/android-drama-timer",
+            "codelif/pyjiit",
+        },
         "prs": set(),
     },
 ]
