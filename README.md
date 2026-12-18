@@ -60,8 +60,10 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 28 merged</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 30 merged</summary>
 
+- [SecureFlow #2986](https://github.com/GauravKarakoti/SecureFlow/pull/2986) — Add homebrew, vs code and extensions links to the navbar (merged)
+- [PetSathi #513](https://github.com/Riya-Kharade/PetSathi/pull/513) — Add the Pet Word Scramble game page (#464) (merged)
 - [CAREERFORGE #6195](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/6195) — Add floating scroll-to-top button with progress ring (#5265) (merged)
 - [CAREERFORGE #6187](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/6187) — Add floating scroll-to-top button with progress ring (#5395) (merged)
 - [Open-Source-Contribution-Atelier #3847](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3847) — Add tone presets to the Maintainer Reply Tone Coach (#3700) (merged)
