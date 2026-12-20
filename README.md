@@ -60,8 +60,10 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 34 merged</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 36 merged</summary>
 
+- [ArcadeVerse #4204](https://github.com/DebasmitaBose0/ArcadeVerse/pull/4204) — Navbar.js once, clip-path glitch, reduced motion, bounded canvas loop (#3919) (merged)
+- [SecureFlow #3081](https://github.com/GauravKarakoti/SecureFlow/pull/3081) — Centre the admin settings, digest and dashboard settings pages (merged)
 - [PetSathi #577](https://github.com/Riya-Kharade/PetSathi/pull/577) — Fix puzzle & brain games hero height and card image cropping (#549) (merged)
 - [PetSathi #614](https://github.com/Riya-Kharade/PetSathi/pull/614) — Add the Catch the Treat game page (#560) (merged)
 - [PetSathi #539](https://github.com/Riya-Kharade/PetSathi/pull/539) — Add the Match the Paw Prints game page (#463) (merged)
@@ -110,9 +112,8 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>Other contributions</b> — 6 open</summary>
+<summary><b>Other contributions</b> — 5 open</summary>
 
-- [ArcadeVerse #4204](https://github.com/DebasmitaBose0/ArcadeVerse/pull/4204) — Navbar.js once, clip-path glitch, reduced motion, bounded canvas loop (#3919) (open, awaiting review)
 - [RepoBrowser #15](https://github.com/life2harsh/RepoBrowser/pull/15) — Replace the regex fallback in extractJsonArray with a string-aware scanner (#8) (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
