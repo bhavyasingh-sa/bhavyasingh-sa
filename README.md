@@ -60,8 +60,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 36 merged</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 37 merged</summary>
 
+- [SecureFlow #3093](https://github.com/GauravKarakoti/SecureFlow/pull/3093) — Add jetbrains plugin link to the navbar (merged)
 - [ArcadeVerse #4204](https://github.com/DebasmitaBose0/ArcadeVerse/pull/4204) — Navbar.js once, clip-path glitch, reduced motion, bounded canvas loop (#3919) (merged)
 - [SecureFlow #3081](https://github.com/GauravKarakoti/SecureFlow/pull/3081) — Centre the admin settings, digest and dashboard settings pages (merged)
 - [PetSathi #577](https://github.com/Riya-Kharade/PetSathi/pull/577) — Fix puzzle & brain games hero height and card image cropping (#549) (merged)
