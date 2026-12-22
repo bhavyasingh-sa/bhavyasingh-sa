@@ -60,8 +60,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 37 merged</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 38 merged</summary>
 
+- [CAREERFORGE #7776](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/7776) — Add dark, light and system theme switcher (#6686) (merged)
 - [SecureFlow #3093](https://github.com/GauravKarakoti/SecureFlow/pull/3093) — Add jetbrains plugin link to the navbar (merged)
 - [ArcadeVerse #4204](https://github.com/DebasmitaBose0/ArcadeVerse/pull/4204) — Navbar.js once, clip-path glitch, reduced motion, bounded canvas loop (#3919) (merged)
 - [SecureFlow #3081](https://github.com/GauravKarakoti/SecureFlow/pull/3081) — Centre the admin settings, digest and dashboard settings pages (merged)
@@ -103,9 +104,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>OSDC Winter of Code 2026</b> — 3 merged, 1 open</summary>
+<summary><b>OSDC Winter of Code 2026</b> — 4 merged</summary>
 
-- [pyjiit #28](https://github.com/codelif/pyjiit/pull/28) — Add pytest and a CI test job with crypto vectors (#19) (open, awaiting review)
+- [pyjiit #28](https://github.com/codelif/pyjiit/pull/28) — Add pytest and a CI test job with crypto vectors (#19) (merged)
 - [URLias #23](https://github.com/SohamKukreti/URLias/pull/23) — Handle host:port and local URLs in normalizeUrl (merged)
 - [android-drama-timer #11](https://github.com/ManOfDiamond/android-drama-timer/pull/11) — Add GitHub Actions workflow for lint and build (#9) (merged)
 - [URLias #21](https://github.com/SohamKukreti/URLias/pull/21) — Add screenshots and demo GIF to README (merged)
