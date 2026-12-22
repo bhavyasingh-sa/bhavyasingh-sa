@@ -60,8 +60,10 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 38 merged</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 39 merged, 1 open</summary>
 
+- [Open-Source-Contribution-Atelier #3887](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3887) — Retry failed queries with backoff without stacking retries (open, awaiting review)
+- [ArcadeVerse #4571](https://github.com/DebasmitaBose0/ArcadeVerse/pull/4571) — Add rel=noopener noreferrer to leaderboard admin link (#4368) (merged)
 - [CAREERFORGE #7776](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/7776) — Add dark, light and system theme switcher (#6686) (merged)
 - [SecureFlow #3093](https://github.com/GauravKarakoti/SecureFlow/pull/3093) — Add jetbrains plugin link to the navbar (merged)
 - [ArcadeVerse #4204](https://github.com/DebasmitaBose0/ArcadeVerse/pull/4204) — Navbar.js once, clip-path glitch, reduced motion, bounded canvas loop (#3919) (merged)
@@ -104,8 +106,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>OSDC Winter of Code 2026</b> — 4 merged</summary>
+<summary><b>OSDC Winter of Code 2026</b> — 4 merged, 1 open</summary>
 
+- [android-drama-timer #14](https://github.com/ManOfDiamond/android-drama-timer/pull/14) — Harden admin secret check on POST /api/drama (open, awaiting review)
 - [pyjiit #28](https://github.com/codelif/pyjiit/pull/28) — Add pytest and a CI test job with crypto vectors (#19) (merged)
 - [URLias #23](https://github.com/SohamKukreti/URLias/pull/23) — Handle host:port and local URLs in normalizeUrl (merged)
 - [android-drama-timer #11](https://github.com/ManOfDiamond/android-drama-timer/pull/11) — Add GitHub Actions workflow for lint and build (#9) (merged)
@@ -114,9 +117,8 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>Other contributions</b> — 6 open</summary>
+<summary><b>Other contributions</b> — 5 open</summary>
 
-- [ArcadeVerse #4571](https://github.com/DebasmitaBose0/ArcadeVerse/pull/4571) — Add rel=noopener noreferrer to leaderboard admin link (#4368) (open, awaiting review)
 - [RepoBrowser #15](https://github.com/life2harsh/RepoBrowser/pull/15) — Replace the regex fallback in extractJsonArray with a string-aware scanner (#8) (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
