@@ -60,9 +60,10 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 39 merged, 1 open</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 40 merged, 1 open</summary>
 
 - [Open-Source-Contribution-Atelier #3887](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3887) — Retry failed queries with backoff without stacking retries (open, awaiting review)
+- [CAREERFORGE #7845](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/7845) — Add persistent dark/light theme toggle (merged)
 - [ArcadeVerse #4571](https://github.com/DebasmitaBose0/ArcadeVerse/pull/4571) — Add rel=noopener noreferrer to leaderboard admin link (#4368) (merged)
 - [CAREERFORGE #7776](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/7776) — Add dark, light and system theme switcher (#6686) (merged)
 - [SecureFlow #3093](https://github.com/GauravKarakoti/SecureFlow/pull/3093) — Add jetbrains plugin link to the navbar (merged)
