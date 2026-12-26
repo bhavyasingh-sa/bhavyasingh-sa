@@ -109,9 +109,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>OSDC Winter of Code 2026</b> — 5 merged, 1 open</summary>
+<summary><b>OSDC Winter of Code 2026</b> — 6 merged</summary>
 
-- [android-drama-timer #15](https://github.com/ManOfDiamond/android-drama-timer/pull/15) — Keep the site up when Redis fails or returns bad data (open, awaiting review)
+- [android-drama-timer #15](https://github.com/ManOfDiamond/android-drama-timer/pull/15) — Keep the site up when Redis fails or returns bad data (merged)
 - [android-drama-timer #14](https://github.com/ManOfDiamond/android-drama-timer/pull/14) — Harden admin secret check on POST /api/drama (merged)
 - [pyjiit #28](https://github.com/codelif/pyjiit/pull/28) — Add pytest and a CI test job with crypto vectors (#19) (merged)
 - [URLias #23](https://github.com/SohamKukreti/URLias/pull/23) — Handle host:port and local URLs in normalizeUrl (merged)
@@ -121,8 +121,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>Other contributions</b> — 5 open</summary>
+<summary><b>Other contributions</b> — 6 open</summary>
 
+- [ArcadeVerse #6557](https://github.com/DebasmitaBose0/ArcadeVerse/pull/6557) — Remove unused stylesheets and add a usage check (#5587) (open, awaiting review)
 - [RepoBrowser #15](https://github.com/life2harsh/RepoBrowser/pull/15) — Replace the regex fallback in extractJsonArray with a string-aware scanner (#8) (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
