@@ -10,7 +10,7 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/stats.svg" alt="bhavyasingh-sa's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20261225" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20261226" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/activity.svg" alt="Activity Overview" width="49%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20261225" alt="Bhavya singh's GitHub Trophies" />
+  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20261226" alt="Bhavya singh's GitHub Trophies" />
 </p>
 
 <p align="center">
@@ -120,8 +120,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>Other contributions</b> — 5 open</summary>
+<summary><b>Other contributions</b> — 6 open</summary>
 
+- [Civic-Help-Setu #6036](https://github.com/GoldRay19/Civic-Help-Setu/pull/6036) — Add government hospital patient feedback and service recovery dashboard (#5832) (open, awaiting review)
 - [RepoBrowser #15](https://github.com/life2harsh/RepoBrowser/pull/15) — Replace the regex fallback in extractJsonArray with a string-aware scanner (#8) (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
