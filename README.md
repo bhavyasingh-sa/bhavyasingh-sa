@@ -60,9 +60,10 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 41 merged, 1 open</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 42 merged, 1 open</summary>
 
 - [Open-Source-Contribution-Atelier #3887](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3887) — Retry failed queries with backoff without stacking retries (open, awaiting review)
+- [Civic-Help-Setu #6036](https://github.com/GoldRay19/Civic-Help-Setu/pull/6036) — Add government hospital patient feedback and service recovery dashboard (#5832) (merged)
 - [SecureFlow #3187](https://github.com/GauravKarakoti/SecureFlow/pull/3187) — Add browser extension popup and icons (merged)
 - [CAREERFORGE #7845](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/7845) — Add persistent dark/light theme toggle (merged)
 - [ArcadeVerse #4571](https://github.com/DebasmitaBose0/ArcadeVerse/pull/4571) — Add rel=noopener noreferrer to leaderboard admin link (#4368) (merged)
@@ -120,9 +121,8 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>Other contributions</b> — 6 open</summary>
+<summary><b>Other contributions</b> — 5 open</summary>
 
-- [Civic-Help-Setu #6036](https://github.com/GoldRay19/Civic-Help-Setu/pull/6036) — Add government hospital patient feedback and service recovery dashboard (#5832) (open, awaiting review)
 - [RepoBrowser #15](https://github.com/life2harsh/RepoBrowser/pull/15) — Replace the regex fallback in extractJsonArray with a string-aware scanner (#8) (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
