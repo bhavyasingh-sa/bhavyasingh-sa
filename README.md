@@ -122,8 +122,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>Other contributions</b> — 5 open</summary>
+<summary><b>Other contributions</b> — 6 open</summary>
 
+- [ArcadeVerse #7004](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7004) — Prune 18 dead duplicate core feature folders (#5588) (open, awaiting review)
 - [RepoBrowser #15](https://github.com/life2harsh/RepoBrowser/pull/15) — Replace the regex fallback in extractJsonArray with a string-aware scanner (#8) (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
