@@ -10,7 +10,7 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/stats.svg" alt="bhavyasingh-sa's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20261227" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20261228" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/activity.svg" alt="Activity Overview" width="49%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20261227" alt="Bhavya singh's GitHub Trophies" />
+  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20261228" alt="Bhavya singh's GitHub Trophies" />
 </p>
 
 <p align="center">
@@ -60,9 +60,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 43 merged, 1 open</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 44 merged</summary>
 
-- [Open-Source-Contribution-Atelier #3887](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3887) — Retry failed queries with backoff without stacking retries (open, awaiting review)
+- [Open-Source-Contribution-Atelier #3887](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3887) — Retry failed queries with backoff without stacking retries (merged)
 - [ArcadeVerse #6557](https://github.com/DebasmitaBose0/ArcadeVerse/pull/6557) — Remove unused stylesheets and add a usage check (#5587) (merged)
 - [Civic-Help-Setu #6036](https://github.com/GoldRay19/Civic-Help-Setu/pull/6036) — Add government hospital patient feedback and service recovery dashboard (#5832) (merged)
 - [SecureFlow #3187](https://github.com/GauravKarakoti/SecureFlow/pull/3187) — Add browser extension popup and icons (merged)
