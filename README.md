@@ -60,9 +60,13 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 45 merged, 1 open</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 48 merged, 2 open</summary>
 
+- [DSA_Studio #321](https://github.com/KanishJebaMathewM/DSA_Studio/pull/321) — Make the crash screen recoverable and link to Help (open, awaiting review)
 - [DSA_Studio #308](https://github.com/KanishJebaMathewM/DSA_Studio/pull/308) — Build Study sessions from bookmarked problems (open, awaiting review)
+- [ArcadeVerse #7504](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7504) — Add Inert Panel Demonstrator lab (merged)
+- [ArcadeVerse #7505](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7505) — Add Step Reorder Table Drill lab (merged)
+- [ArcadeVerse #7882](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7882) — Add Form Help Text Mapper lab (merged)
 - [ArcadeVerse #7004](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7004) — Prune 18 dead duplicate core feature folders (#5588) (merged)
 - [Open-Source-Contribution-Atelier #3887](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3887) — Retry failed queries with backoff without stacking retries (merged)
 - [ArcadeVerse #6557](https://github.com/DebasmitaBose0/ArcadeVerse/pull/6557) — Remove unused stylesheets and add a usage check (#5587) (merged)
@@ -124,10 +128,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>Other contributions</b> — 7 open</summary>
+<summary><b>Other contributions</b> — 6 open</summary>
 
-- [ArcadeVerse #7505](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7505) — Add Step Reorder Table Drill lab (open, awaiting review)
-- [ArcadeVerse #7504](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7504) — Add Inert Panel Demonstrator lab (open, awaiting review)
+- [react-email #4073](https://github.com/resend/react-email/pull/4073) — Name the toolbar's icon buttons (open, awaiting review)
 - [RepoBrowser #15](https://github.com/life2harsh/RepoBrowser/pull/15) — Replace the regex fallback in extractJsonArray with a string-aware scanner (#8) (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
