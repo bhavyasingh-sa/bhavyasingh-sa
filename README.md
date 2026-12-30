@@ -60,10 +60,13 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 48 merged, 2 open</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 51 merged, 2 open</summary>
 
 - [DSA_Studio #321](https://github.com/KanishJebaMathewM/DSA_Studio/pull/321) — Make the crash screen recoverable and link to Help (open, awaiting review)
 - [DSA_Studio #308](https://github.com/KanishJebaMathewM/DSA_Studio/pull/308) — Build Study sessions from bookmarked problems (open, awaiting review)
+- [ArcadeVerse #8872](https://github.com/DebasmitaBose0/ArcadeVerse/pull/8872) — Add Box Model History Stack Explorer lab (merged)
+- [ArcadeVerse #8871](https://github.com/DebasmitaBose0/ArcadeVerse/pull/8871) — Add Box Model Empty State Comparator lab (merged)
+- [ArcadeVerse #8870](https://github.com/DebasmitaBose0/ArcadeVerse/pull/8870) — Add Date Range Error Recovery Simulator lab (merged)
 - [ArcadeVerse #7504](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7504) — Add Inert Panel Demonstrator lab (merged)
 - [ArcadeVerse #7505](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7505) — Add Step Reorder Table Drill lab (merged)
 - [ArcadeVerse #7882](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7882) — Add Form Help Text Mapper lab (merged)
