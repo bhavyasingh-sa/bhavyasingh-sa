@@ -10,7 +10,7 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/stats.svg" alt="bhavyasingh-sa's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20261231" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20270101" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/activity.svg" alt="Activity Overview" width="49%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20261231" alt="Bhavya singh's GitHub Trophies" />
+  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20270101" alt="Bhavya singh's GitHub Trophies" />
 </p>
 
 <p align="center">
@@ -119,8 +119,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>OSDC Winter of Code 2026</b> — 7 merged</summary>
+<summary><b>OSDC Winter of Code 2026</b> — 7 merged, 1 open</summary>
 
+- [pyjiit #36](https://github.com/codelif/pyjiit/pull/36) — Clean up packaging (#18) (open, awaiting review)
 - [pyjiit #34](https://github.com/codelif/pyjiit/pull/34) — Save and restore sessions (#23) (merged)
 - [android-drama-timer #15](https://github.com/ManOfDiamond/android-drama-timer/pull/15) — Keep the site up when Redis fails or returns bad data (merged)
 - [android-drama-timer #14](https://github.com/ManOfDiamond/android-drama-timer/pull/14) — Harden admin secret check on POST /api/drama (merged)
