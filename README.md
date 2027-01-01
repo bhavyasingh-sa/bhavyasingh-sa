@@ -119,9 +119,9 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>OSDC Winter of Code 2026</b> — 7 merged, 1 open</summary>
+<summary><b>OSDC Winter of Code 2026</b> — 8 merged</summary>
 
-- [pyjiit #36](https://github.com/codelif/pyjiit/pull/36) — Clean up packaging (#18) (open, awaiting review)
+- [pyjiit #36](https://github.com/codelif/pyjiit/pull/36) — Clean up packaging (#18) (merged)
 - [pyjiit #34](https://github.com/codelif/pyjiit/pull/34) — Save and restore sessions (#23) (merged)
 - [android-drama-timer #15](https://github.com/ManOfDiamond/android-drama-timer/pull/15) — Keep the site up when Redis fails or returns bad data (merged)
 - [android-drama-timer #14](https://github.com/ManOfDiamond/android-drama-timer/pull/14) — Harden admin secret check on POST /api/drama (merged)
@@ -133,13 +133,14 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>Other contributions</b> — 1 merged, 5 open</summary>
+<summary><b>Other contributions</b> — 2 merged, 5 open</summary>
 
 - [react-email #4073](https://github.com/resend/react-email/pull/4073) — Name the toolbar's icon buttons (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
 - [dynamic_ledge #10](https://github.com/shandilyaswagat/dynamic_ledge/pull/10) — Choose what Home shows, and add your own tiles (open, awaiting review)
 - [dynamic_ledge #9](https://github.com/shandilyaswagat/dynamic_ledge/pull/9) — Show the brightness indicator only for the brightness keys, and shorten it (open, awaiting review)
 - [dynamic_ledge #8](https://github.com/shandilyaswagat/dynamic_ledge/pull/8) — Add an Edit menu so copy and paste work in the notch's text fields (open, awaiting review)
+- [gitcompare #195](https://github.com/Kuldeeep18/gitcompare/pull/195) — Return no contributors for an empty repository (merged)
 - [RepoBrowser #15](https://github.com/life2harsh/RepoBrowser/pull/15) — Replace the regex fallback in extractJsonArray with a string-aware scanner (#8) (merged)
 
 </details>
