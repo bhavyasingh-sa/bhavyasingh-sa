@@ -10,7 +10,7 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/stats.svg" alt="bhavyasingh-sa's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20270101" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=bhavyasingh-sa&theme=nightowl&hide_border=true&cache_seconds=86400&v=20270102" alt="bhavyasingh-sa's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
   <img src="https://bhavya-profile-cards.profile-cards.workers.dev/activity.svg" alt="Activity Overview" width="49%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20270101" alt="Bhavya singh's GitHub Trophies" />
+  <img src="https://github-profile-trophy-pi.vercel.app/?username=bhavyasingh-sa&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400&v=20270102" alt="Bhavya singh's GitHub Trophies" />
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 
 <!-- OPEN_SOURCE:START -->
 <details>
-<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 52 merged, 1 open</summary>
+<summary><b>Nexus Spring of Code 2026 (NSoC '26)</b> — 46 merged, 1 open</summary>
 
 - [DSA_Studio #308](https://github.com/KanishJebaMathewM/DSA_Studio/pull/308) — Build Study sessions from bookmarked problems (open, awaiting review)
 - [DSA_Studio #321](https://github.com/KanishJebaMathewM/DSA_Studio/pull/321) — Make the crash screen recoverable and link to Help (merged)
@@ -71,7 +71,6 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 - [ArcadeVerse #7505](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7505) — Add Step Reorder Table Drill lab (merged)
 - [ArcadeVerse #7882](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7882) — Add Form Help Text Mapper lab (merged)
 - [ArcadeVerse #7004](https://github.com/DebasmitaBose0/ArcadeVerse/pull/7004) — Prune 18 dead duplicate core feature folders (#5588) (merged)
-- [Open-Source-Contribution-Atelier #3887](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3887) — Retry failed queries with backoff without stacking retries (merged)
 - [ArcadeVerse #6557](https://github.com/DebasmitaBose0/ArcadeVerse/pull/6557) — Remove unused stylesheets and add a usage check (#5587) (merged)
 - [Civic-Help-Setu #6036](https://github.com/GoldRay19/Civic-Help-Setu/pull/6036) — Add government hospital patient feedback and service recovery dashboard (#5832) (merged)
 - [SecureFlow #3187](https://github.com/GauravKarakoti/SecureFlow/pull/3187) — Add browser extension popup and icons (merged)
@@ -89,17 +88,12 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 - [PetSathi #513](https://github.com/Riya-Kharade/PetSathi/pull/513) — Add the Pet Word Scramble game page (#464) (merged)
 - [CAREERFORGE #6195](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/6195) — Add floating scroll-to-top button with progress ring (#5265) (merged)
 - [CAREERFORGE #6187](https://github.com/Pratyush-Panda-2006/CAREERFORGE/pull/6187) — Add floating scroll-to-top button with progress ring (#5395) (merged)
-- [Open-Source-Contribution-Atelier #3847](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3847) — Add tone presets to the Maintainer Reply Tone Coach (#3700) (merged)
-- [Open-Source-Contribution-Atelier #3841](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3841) — Add factory_boy factories and use them in the tests (#3743) (merged)
-- [Open-Source-Contribution-Atelier #3819](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3819) — Enforce one card per front/back pair in a deck (merged)
 - [SecureFlow #2737](https://github.com/GauravKarakoti/SecureFlow/pull/2737) — Align skill docs and manifest with validation rules (#2455) (merged)
 - [kalamio #187](https://github.com/kalamiohq/kalamio/pull/187) — Use article, time and real links on the article page (merged)
 - [kalamio #181](https://github.com/kalamiohq/kalamio/pull/181) — Stop escaping article text on save (merged)
 - [SecureFlow #2561](https://github.com/GauravKarakoti/SecureFlow/pull/2561) — Close secret-redaction gaps across report formats (#2453) (merged)
 - [kalamio #179](https://github.com/kalamiohq/kalamio/pull/179) — Use real headings on the home feed and the article page (merged)
 - [Civic-Help-Setu #2357](https://github.com/GoldRay19/Civic-Help-Setu/pull/2357) — Export only the selected service records (#1955) (merged)
-- [Open-Source-Contribution-Atelier #3797](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3797) — Stop the global .flex.gap-N rule from centring every flex row (#3787) (merged)
-- [Open-Source-Contribution-Atelier #3796](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3796) — Validate lesson slugs as lowercase kebab-case (#3745) (merged)
 - [PetSathi #381](https://github.com/Riya-Kharade/PetSathi/pull/381) — Replace the emojis on the Dogs topic cards with icons and update the Dog Breeds photo (merged)
 - [kalamio #166](https://github.com/kalamiohq/kalamio/pull/166) — Show the saved bio length and fix the wording in the Edit Profile counter (merged)
 - [kalamio #161](https://github.com/kalamiohq/kalamio/pull/161) — Hide like and comment counts when they're zero (merged)
@@ -133,7 +127,7 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 </details>
 
 <details>
-<summary><b>Other contributions</b> — 2 merged, 5 open</summary>
+<summary><b>Other contributions</b> — 8 merged, 5 open</summary>
 
 - [react-email #4073](https://github.com/resend/react-email/pull/4073) — Name the toolbar's icon buttons (open, awaiting review)
 - [dynamic_ledge #15](https://github.com/shandilyaswagat/dynamic_ledge/pull/15) — Make the Glass theme real Liquid Glass on macOS 26 and later (open, awaiting review)
@@ -142,6 +136,12 @@ Contributing through Nexus Spring of Code 2026 (NSoC '26) and OSDC Winter of Cod
 - [dynamic_ledge #8](https://github.com/shandilyaswagat/dynamic_ledge/pull/8) — Add an Edit menu so copy and paste work in the notch's text fields (open, awaiting review)
 - [gitcompare #195](https://github.com/Kuldeeep18/gitcompare/pull/195) — Return no contributors for an empty repository (merged)
 - [RepoBrowser #15](https://github.com/life2harsh/RepoBrowser/pull/15) — Replace the regex fallback in extractJsonArray with a string-aware scanner (#8) (merged)
+- [Open-Source-Contribution-Atelier #3887](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3887) — Retry failed queries with backoff without stacking retries (merged)
+- [Open-Source-Contribution-Atelier #3847](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3847) — Add tone presets to the Maintainer Reply Tone Coach (#3700) (merged)
+- [Open-Source-Contribution-Atelier #3841](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3841) — Add factory_boy factories and use them in the tests (#3743) (merged)
+- [Open-Source-Contribution-Atelier #3819](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3819) — Enforce one card per front/back pair in a deck (merged)
+- [Open-Source-Contribution-Atelier #3797](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3797) — Stop the global .flex.gap-N rule from centring every flex row (#3787) (merged)
+- [Open-Source-Contribution-Atelier #3796](https://github.com/nandinigoyaldev/Open-Source-Contribution-Atelier/pull/3796) — Validate lesson slugs as lowercase kebab-case (#3745) (merged)
 
 </details>
 <!-- OPEN_SOURCE:END -->
